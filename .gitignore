@@ -1,0 +1,8 @@
+# Arduino build
+build/
+*.hex
+*.elf
+
+# System
+.DS_Store
+Thumbs.db
